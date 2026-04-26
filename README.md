@@ -18,6 +18,10 @@ Prism is a [UnifiedPush](https://unifiedpush.org/) distributor with support for 
 
 Use it with any [UnifiedPush-compatible app](https://unifiedpush.org/users/apps/) to receive private, server-independent push notifications. Powered by [Mozilla Autopush](https://github.com/mozilla-services/autopush-rs) by default; transport URL is configurable in settings.
 
+# LICENSE
+
+**[AGPL v3.0 only](https://spdx.org/licenses/AGPL-3.0-only.html)**
+
 ## Reproducible builds
 
 Release APKs are [reproducible](https://f-droid.org/docs/Reproducible_Builds/). You can verify that the APK you download matches the source code by building it yourself and comparing the output.
